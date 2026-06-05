@@ -1,0 +1,1196 @@
+Uri: http://maps.google.com/maps/api/js
+File Name: C:\Downloaded Web Sites\techzaa.in\maps\api\js
+Content Type: text/javascript
+
+Uri: https://apexcharts.com/samples/assets/github-data.js
+File Name: C:\Downloaded Web Sites\techzaa.in\samples\assets\github-data.js
+Content Type: application/javascript
+
+Uri: https://apexcharts.com/samples/assets/irregular-data-series.js
+File Name: C:\Downloaded Web Sites\techzaa.in\samples\assets\irregular-data-series.js
+Content Type: application/javascript
+
+Uri: https://apexcharts.com/samples/assets/ohlc.js
+File Name: C:\Downloaded Web Sites\techzaa.in\samples\assets\ohlc.js
+Content Type: application/javascript
+
+Uri: https://apexcharts.com/samples/assets/series1000.js
+File Name: C:\Downloaded Web Sites\techzaa.in\samples\assets\series1000.js
+Content Type: application/javascript
+
+Uri: https://apexcharts.com/samples/assets/stock-prices.js
+File Name: C:\Downloaded Web Sites\techzaa.in\samples\assets\stock-prices.js
+Content Type: application/javascript
+
+Uri: https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/fonts/tabler-icons.eot?
+File Name: C:\Downloaded Web Sites\techzaa.in\npm\@tabler\icons-webfont@latest\fonts\tabler-icons-1.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/fonts/tabler-icons.eot?v2.47.0
+File Name: C:\Downloaded Web Sites\techzaa.in\npm\@tabler\icons-webfont@latest\fonts\tabler-icons.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/fonts/tabler-icons.ttf?v2.47.0
+File Name: C:\Downloaded Web Sites\techzaa.in\npm\@tabler\icons-webfont@latest\fonts\tabler-icons.ttf
+Content Type: font/ttf
+
+Uri: https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/fonts/tabler-icons.woff2?v2.47.0
+File Name: C:\Downloaded Web Sites\techzaa.in\npm\@tabler\icons-webfont@latest\fonts\tabler-icons.woff2
+Content Type: font/woff2
+
+Uri: https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/fonts/tabler-icons.woff?
+File Name: C:\Downloaded Web Sites\techzaa.in\npm\@tabler\icons-webfont@latest\fonts\tabler-icons.woff
+Content Type: font/woff
+
+Uri: https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css
+File Name: C:\Downloaded Web Sites\techzaa.in\npm\@tabler\icons-webfont@latest\tabler-icons.min.css
+Content Type: text/css
+
+Uri: https://cdnjs.cloudflare.com/ajax/libs/dayjs/1.11.0/dayjs.min.js
+File Name: C:\Downloaded Web Sites\techzaa.in\ajax\libs\dayjs\1.11.0\dayjs.min.js
+Content Type: application/javascript
+
+Uri: https://cdnjs.cloudflare.com/ajax/libs/dayjs/1.11.0/plugin/quarterOfYear.min.js
+File Name: C:\Downloaded Web Sites\techzaa.in\ajax\libs\dayjs\1.11.0\plugin\quarterOfYear.min.js
+Content Type: application/javascript
+
+Uri: https://cdnjs.cloudflare.com/ajax/libs/dayjs/1.8.17/dayjs.min.js
+File Name: C:\Downloaded Web Sites\techzaa.in\ajax\libs\dayjs\1.8.17\dayjs.min.js
+Content Type: application/javascript
+
+Uri: https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Play:wght@400;700&display=swap
+File Name: C:\Downloaded Web Sites\techzaa.in\css2
+Content Type: text/css
+
+Uri: https://fonts.gstatic.com/s/hankengrotesk/v8/ieVo2YZDLWuGJpnzaiwFXS9tYtpY_d6T_POl0fRJeyUbpfBJ.ttf
+File Name: C:\Downloaded Web Sites\techzaa.in\s\hankengrotesk\v8\ieVo2YZDLWuGJpnzaiwFXS9tYtpY_d6T_POl0fRJeyUbpfBJ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/hankengrotesk/v8/ieVo2YZDLWuGJpnzaiwFXS9tYtpY_d6T_POl0fRJeyUyovBJ.ttf
+File Name: C:\Downloaded Web Sites\techzaa.in\s\hankengrotesk\v8\ieVo2YZDLWuGJpnzaiwFXS9tYtpY_d6T_POl0fRJeyUyovBJ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/hankengrotesk/v8/ieVo2YZDLWuGJpnzaiwFXS9tYtpY_d6T_POl0fRJeyUypfBJ.ttf
+File Name: C:\Downloaded Web Sites\techzaa.in\s\hankengrotesk\v8\ieVo2YZDLWuGJpnzaiwFXS9tYtpY_d6T_POl0fRJeyUypfBJ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/hankengrotesk/v8/ieVo2YZDLWuGJpnzaiwFXS9tYtpY_d6T_POl0fRJeyVspfBJ.ttf
+File Name: C:\Downloaded Web Sites\techzaa.in\s\hankengrotesk\v8\ieVo2YZDLWuGJpnzaiwFXS9tYtpY_d6T_POl0fRJeyVspfBJ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/hankengrotesk/v8/ieVo2YZDLWuGJpnzaiwFXS9tYtpY_d6T_POl0fRJeyVVpfBJ.ttf
+File Name: C:\Downloaded Web Sites\techzaa.in\s\hankengrotesk\v8\ieVo2YZDLWuGJpnzaiwFXS9tYtpY_d6T_POl0fRJeyVVpfBJ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/hankengrotesk/v8/ieVo2YZDLWuGJpnzaiwFXS9tYtpY_d6T_POl0fRJeyWAovBJ.ttf
+File Name: C:\Downloaded Web Sites\techzaa.in\s\hankengrotesk\v8\ieVo2YZDLWuGJpnzaiwFXS9tYtpY_d6T_POl0fRJeyWAovBJ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/hankengrotesk/v8/ieVo2YZDLWuGJpnzaiwFXS9tYtpY_d6T_POl0fRJeyWyovBJ.ttf
+File Name: C:\Downloaded Web Sites\techzaa.in\s\hankengrotesk\v8\ieVo2YZDLWuGJpnzaiwFXS9tYtpY_d6T_POl0fRJeyWyovBJ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/hankengrotesk/v8/ieVo2YZDLWuGJpnzaiwFXS9tYtpY_d6T_POl0fRJeyWyo_BJ.ttf
+File Name: C:\Downloaded Web Sites\techzaa.in\s\hankengrotesk\v8\ieVo2YZDLWuGJpnzaiwFXS9tYtpY_d6T_POl0fRJeyWyo_BJ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/hankengrotesk/v8/ieVo2YZDLWuGJpnzaiwFXS9tYtpY_d6T_POl0fRJeyXsovBJ.ttf
+File Name: C:\Downloaded Web Sites\techzaa.in\s\hankengrotesk\v8\ieVo2YZDLWuGJpnzaiwFXS9tYtpY_d6T_POl0fRJeyXsovBJ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/hankengrotesk/v8/ieVq2YZDLWuGJpnzaiwFXS9tYvBRzyFLlZg_f_Nc7WZa4Q.ttf
+File Name: C:\Downloaded Web Sites\techzaa.in\s\hankengrotesk\v8\ieVq2YZDLWuGJpnzaiwFXS9tYvBRzyFLlZg_f_Nc7WZa4Q.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/hankengrotesk/v8/ieVq2YZDLWuGJpnzaiwFXS9tYvBRzyFLlZg_f_NcbWFa4Q.ttf
+File Name: C:\Downloaded Web Sites\techzaa.in\s\hankengrotesk\v8\ieVq2YZDLWuGJpnzaiwFXS9tYvBRzyFLlZg_f_NcbWFa4Q.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/hankengrotesk/v8/ieVq2YZDLWuGJpnzaiwFXS9tYvBRzyFLlZg_f_NcGmFa4Q.ttf
+File Name: C:\Downloaded Web Sites\techzaa.in\s\hankengrotesk\v8\ieVq2YZDLWuGJpnzaiwFXS9tYvBRzyFLlZg_f_NcGmFa4Q.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/hankengrotesk/v8/ieVq2YZDLWuGJpnzaiwFXS9tYvBRzyFLlZg_f_NcgWZa4Q.ttf
+File Name: C:\Downloaded Web Sites\techzaa.in\s\hankengrotesk\v8\ieVq2YZDLWuGJpnzaiwFXS9tYvBRzyFLlZg_f_NcgWZa4Q.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/hankengrotesk/v8/ieVq2YZDLWuGJpnzaiwFXS9tYvBRzyFLlZg_f_NcM2Fa4Q.ttf
+File Name: C:\Downloaded Web Sites\techzaa.in\s\hankengrotesk\v8\ieVq2YZDLWuGJpnzaiwFXS9tYvBRzyFLlZg_f_NcM2Fa4Q.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/hankengrotesk/v8/ieVq2YZDLWuGJpnzaiwFXS9tYvBRzyFLlZg_f_NcM2Za4Q.ttf
+File Name: C:\Downloaded Web Sites\techzaa.in\s\hankengrotesk\v8\ieVq2YZDLWuGJpnzaiwFXS9tYvBRzyFLlZg_f_NcM2Za4Q.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/hankengrotesk/v8/ieVq2YZDLWuGJpnzaiwFXS9tYvBRzyFLlZg_f_Ncs2da4Q.ttf
+File Name: C:\Downloaded Web Sites\techzaa.in\s\hankengrotesk\v8\ieVq2YZDLWuGJpnzaiwFXS9tYvBRzyFLlZg_f_Ncs2da4Q.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/hankengrotesk/v8/ieVq2YZDLWuGJpnzaiwFXS9tYvBRzyFLlZg_f_Ncs2Za4Q.ttf
+File Name: C:\Downloaded Web Sites\techzaa.in\s\hankengrotesk\v8\ieVq2YZDLWuGJpnzaiwFXS9tYvBRzyFLlZg_f_Ncs2Za4Q.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/hankengrotesk/v8/ieVq2YZDLWuGJpnzaiwFXS9tYvBRzyFLlZg_f_NcVGFa4Q.ttf
+File Name: C:\Downloaded Web Sites\techzaa.in\s\hankengrotesk\v8\ieVq2YZDLWuGJpnzaiwFXS9tYvBRzyFLlZg_f_NcVGFa4Q.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/play/v19/6ae84K2oVqwItm4TOpc.ttf
+File Name: C:\Downloaded Web Sites\techzaa.in\s\play\v19\6ae84K2oVqwItm4TOpc.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/play/v19/6aez4K2oVqwIjtI.ttf
+File Name: C:\Downloaded Web Sites\techzaa.in\s\play\v19\6aez4K2oVqwIjtI.ttf
+Content Type: font/ttf
+
+Uri: https://techzaa.in/larkon/admin/apps-calendar.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\apps-calendar.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/apps-chat.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\apps-chat.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/apps-email.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\apps-email.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/apps-todo.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\apps-todo.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/assets/css/app.min.css
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\css\app.min.css
+Content Type: text/css
+
+Uri: https://techzaa.in/larkon/admin/assets/css/icons.min.css
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\css\icons.min.css
+Content Type: text/css
+
+Uri: https://techzaa.in/larkon/admin/assets/css/vendor.min.css
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\css\vendor.min.css
+Content Type: text/css
+
+Uri: https://techzaa.in/larkon/admin/assets/fonts/boxicons.eot
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\fonts\boxicons.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://techzaa.in/larkon/admin/assets/fonts/boxicons.svg?
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\fonts\boxicons.svg
+Content Type: image/svg+xml
+
+Uri: https://techzaa.in/larkon/admin/assets/fonts/boxicons.ttf
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\fonts\boxicons.ttf
+Content Type: font/ttf
+
+Uri: https://techzaa.in/larkon/admin/assets/fonts/boxicons.woff
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\fonts\boxicons.woff
+Content Type: font/woff
+
+Uri: https://techzaa.in/larkon/admin/assets/fonts/boxicons.woff2
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\fonts\boxicons.woff2
+Content Type: font/woff2
+
+Uri: https://techzaa.in/larkon/admin/assets/fonts/tabler-icons.ttf?v3.4.0
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\fonts\tabler-icons.ttf
+Content Type: font/ttf
+
+Uri: https://techzaa.in/larkon/admin/assets/fonts/tabler-icons.woff2?v3.4.0
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\fonts\tabler-icons.woff2
+Content Type: font/woff2
+
+Uri: https://techzaa.in/larkon/admin/assets/fonts/tabler-icons.woff?
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\fonts\tabler-icons.woff
+Content Type: font/woff
+
+Uri: https://techzaa.in/larkon/admin/assets/images/404-error.png
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\404-error.png
+Content Type: image/png
+
+Uri: https://techzaa.in/larkon/admin/assets/images/app-calendar/facebook.png
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\app-calendar\facebook.png
+Content Type: image/png
+
+Uri: https://techzaa.in/larkon/admin/assets/images/app-calendar/google-analytics.png
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\app-calendar\google-analytics.png
+Content Type: image/png
+
+Uri: https://techzaa.in/larkon/admin/assets/images/app-calendar/google-mail.png
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\app-calendar\google-mail.png
+Content Type: image/png
+
+Uri: https://techzaa.in/larkon/admin/assets/images/app-calendar/google-meet.png
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\app-calendar\google-meet.png
+Content Type: image/png
+
+Uri: https://techzaa.in/larkon/admin/assets/images/app-calendar/slack.png
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\app-calendar\slack.png
+Content Type: image/png
+
+Uri: https://techzaa.in/larkon/admin/assets/images/app-calendar/stripe.png
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\app-calendar\stripe.png
+Content Type: image/png
+
+Uri: https://techzaa.in/larkon/admin/assets/images/app-calendar/zoom.png
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\app-calendar\zoom.png
+Content Type: image/png
+
+Uri: https://techzaa.in/larkon/admin/assets/images/brands/dhl.png
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\brands\dhl.png
+Content Type: image/png
+
+Uri: https://techzaa.in/larkon/admin/assets/images/brands/fedex.png
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\brands\fedex.png
+Content Type: image/png
+
+Uri: https://techzaa.in/larkon/admin/assets/images/brands/ups.png
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\brands\ups.png
+Content Type: image/png
+
+Uri: https://techzaa.in/larkon/admin/assets/images/card/mastercard.svg
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\card\mastercard.svg
+Content Type: image/svg+xml
+
+Uri: https://techzaa.in/larkon/admin/assets/images/card/paypal.svg
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\card\paypal.svg
+Content Type: image/svg+xml
+
+Uri: https://techzaa.in/larkon/admin/assets/images/card/stripe.svg
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\card\stripe.svg
+Content Type: image/svg+xml
+
+Uri: https://techzaa.in/larkon/admin/assets/images/card/visa.svg
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\card\visa.svg
+Content Type: image/svg+xml
+
+Uri: https://techzaa.in/larkon/admin/assets/images/check-2.png
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\check-2.png
+Content Type: image/png
+
+Uri: https://techzaa.in/larkon/admin/assets/images/coming-soon.png
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\coming-soon.png
+Content Type: image/png
+
+Uri: https://techzaa.in/larkon/admin/assets/images/double.png
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\double.png
+Content Type: image/png
+
+Uri: https://techzaa.in/larkon/admin/assets/images/favicon.ico
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\favicon.ico
+Content Type: image/vnd.microsoft.icon
+
+Uri: https://techzaa.in/larkon/admin/assets/images/logo-dark.png
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\logo-dark.png
+Content Type: image/png
+
+Uri: https://techzaa.in/larkon/admin/assets/images/logo-light.png
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\logo-light.png
+Content Type: image/png
+
+Uri: https://techzaa.in/larkon/admin/assets/images/logo-sm.png
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\logo-sm.png
+Content Type: image/png
+
+Uri: https://techzaa.in/larkon/admin/assets/images/maintenance-2.png
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\maintenance-2.png
+Content Type: image/png
+
+Uri: https://techzaa.in/larkon/admin/assets/images/party.png
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\party.png
+Content Type: image/png
+
+Uri: https://techzaa.in/larkon/admin/assets/images/product/p-1.png
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\product\p-1.png
+Content Type: image/png
+
+Uri: https://techzaa.in/larkon/admin/assets/images/product/p-10.png
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\product\p-10.png
+Content Type: image/png
+
+Uri: https://techzaa.in/larkon/admin/assets/images/product/p-11.png
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\product\p-11.png
+Content Type: image/png
+
+Uri: https://techzaa.in/larkon/admin/assets/images/product/p-12.png
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\product\p-12.png
+Content Type: image/png
+
+Uri: https://techzaa.in/larkon/admin/assets/images/product/p-13.png
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\product\p-13.png
+Content Type: image/png
+
+Uri: https://techzaa.in/larkon/admin/assets/images/product/p-14.png
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\product\p-14.png
+Content Type: image/png
+
+Uri: https://techzaa.in/larkon/admin/assets/images/product/p-2.png
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\product\p-2.png
+Content Type: image/png
+
+Uri: https://techzaa.in/larkon/admin/assets/images/product/p-3.png
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\product\p-3.png
+Content Type: image/png
+
+Uri: https://techzaa.in/larkon/admin/assets/images/product/p-4.png
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\product\p-4.png
+Content Type: image/png
+
+Uri: https://techzaa.in/larkon/admin/assets/images/product/p-5.png
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\product\p-5.png
+Content Type: image/png
+
+Uri: https://techzaa.in/larkon/admin/assets/images/product/p-6.png
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\product\p-6.png
+Content Type: image/png
+
+Uri: https://techzaa.in/larkon/admin/assets/images/product/p-7.png
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\product\p-7.png
+Content Type: image/png
+
+Uri: https://techzaa.in/larkon/admin/assets/images/product/p-8.png
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\product\p-8.png
+Content Type: image/png
+
+Uri: https://techzaa.in/larkon/admin/assets/images/product/p-9.png
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\product\p-9.png
+Content Type: image/png
+
+Uri: https://techzaa.in/larkon/admin/assets/images/products/product-1(1).png
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\products\product-1(1).png
+Content Type: image/png
+
+Uri: https://techzaa.in/larkon/admin/assets/images/products/product-1(2).png
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\products\product-1(2).png
+Content Type: image/png
+
+Uri: https://techzaa.in/larkon/admin/assets/images/products/product-4.png
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\products\product-4.png
+Content Type: image/png
+
+Uri: https://techzaa.in/larkon/admin/assets/images/products/product-5.png
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\products\product-5.png
+Content Type: image/png
+
+Uri: https://techzaa.in/larkon/admin/assets/images/products/product-6.png
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\products\product-6.png
+Content Type: image/png
+
+Uri: https://techzaa.in/larkon/admin/assets/images/qr-code.png
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\qr-code.png
+Content Type: image/png
+
+Uri: https://techzaa.in/larkon/admin/assets/images/seller/dyson.svg
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\seller\dyson.svg
+Content Type: image/svg+xml
+
+Uri: https://techzaa.in/larkon/admin/assets/images/seller/gopro.svg
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\seller\gopro.svg
+Content Type: image/svg+xml
+
+Uri: https://techzaa.in/larkon/admin/assets/images/seller/h&m.svg
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\seller\h&m.svg
+Content Type: image/svg+xml
+
+Uri: https://techzaa.in/larkon/admin/assets/images/seller/huawei.svg
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\seller\huawei.svg
+Content Type: image/svg+xml
+
+Uri: https://techzaa.in/larkon/admin/assets/images/seller/nike.svg
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\seller\nike.svg
+Content Type: image/svg+xml
+
+Uri: https://techzaa.in/larkon/admin/assets/images/seller/rolex.svg
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\seller\rolex.svg
+Content Type: image/svg+xml
+
+Uri: https://techzaa.in/larkon/admin/assets/images/seller/thenorthface.svg
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\seller\thenorthface.svg
+Content Type: image/svg+xml
+
+Uri: https://techzaa.in/larkon/admin/assets/images/seller/zara.svg
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\seller\zara.svg
+Content Type: image/svg+xml
+
+Uri: https://techzaa.in/larkon/admin/assets/images/small/img-1.jpg
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\small\img-1.jpg
+Content Type: image/jpeg
+
+Uri: https://techzaa.in/larkon/admin/assets/images/small/img-10.jpg
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\small\img-10.jpg
+Content Type: image/jpeg
+
+Uri: https://techzaa.in/larkon/admin/assets/images/small/img-2.jpg
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\small\img-2.jpg
+Content Type: image/jpeg
+
+Uri: https://techzaa.in/larkon/admin/assets/images/small/img-3.jpg
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\small\img-3.jpg
+Content Type: image/jpeg
+
+Uri: https://techzaa.in/larkon/admin/assets/images/small/img-4.jpg
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\small\img-4.jpg
+Content Type: image/jpeg
+
+Uri: https://techzaa.in/larkon/admin/assets/images/small/img-5.jpg
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\small\img-5.jpg
+Content Type: image/jpeg
+
+Uri: https://techzaa.in/larkon/admin/assets/images/small/img-6.jpg
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\small\img-6.jpg
+Content Type: image/jpeg
+
+Uri: https://techzaa.in/larkon/admin/assets/images/small/img-7.jpg
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\small\img-7.jpg
+Content Type: image/jpeg
+
+Uri: https://techzaa.in/larkon/admin/assets/images/small/img-8.jpg
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\small\img-8.jpg
+Content Type: image/jpeg
+
+Uri: https://techzaa.in/larkon/admin/assets/images/small/img-9.jpg
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\small\img-9.jpg
+Content Type: image/jpeg
+
+Uri: https://techzaa.in/larkon/admin/assets/images/user-profile.png
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\user-profile.png
+Content Type: image/png
+
+Uri: https://techzaa.in/larkon/admin/assets/images/users/avatar-1.jpg
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\users\avatar-1.jpg
+Content Type: image/jpeg
+
+Uri: https://techzaa.in/larkon/admin/assets/images/users/avatar-10.jpg
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\users\avatar-10.jpg
+Content Type: image/jpeg
+
+Uri: https://techzaa.in/larkon/admin/assets/images/users/avatar-11.jpg
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\users\avatar-11.jpg
+Content Type: image/jpeg
+
+Uri: https://techzaa.in/larkon/admin/assets/images/users/avatar-12.jpg
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\users\avatar-12.jpg
+Content Type: image/jpeg
+
+Uri: https://techzaa.in/larkon/admin/assets/images/users/avatar-2.jpg
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\users\avatar-2.jpg
+Content Type: image/jpeg
+
+Uri: https://techzaa.in/larkon/admin/assets/images/users/avatar-3.jpg
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\users\avatar-3.jpg
+Content Type: image/jpeg
+
+Uri: https://techzaa.in/larkon/admin/assets/images/users/avatar-4.jpg
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\users\avatar-4.jpg
+Content Type: image/jpeg
+
+Uri: https://techzaa.in/larkon/admin/assets/images/users/avatar-5.jpg
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\users\avatar-5.jpg
+Content Type: image/jpeg
+
+Uri: https://techzaa.in/larkon/admin/assets/images/users/avatar-6.jpg
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\users\avatar-6.jpg
+Content Type: image/jpeg
+
+Uri: https://techzaa.in/larkon/admin/assets/images/users/avatar-7.jpg
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\users\avatar-7.jpg
+Content Type: image/jpeg
+
+Uri: https://techzaa.in/larkon/admin/assets/images/users/avatar-8.jpg
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\users\avatar-8.jpg
+Content Type: image/jpeg
+
+Uri: https://techzaa.in/larkon/admin/assets/images/users/avatar-9.jpg
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\users\avatar-9.jpg
+Content Type: image/jpeg
+
+Uri: https://techzaa.in/larkon/admin/assets/images/users/chat.jpg
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\users\chat.jpg
+Content Type: image/jpeg
+
+Uri: https://techzaa.in/larkon/admin/assets/images/users/dummy-avatar.jpg
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\images\users\dummy-avatar.jpg
+Content Type: image/jpeg
+
+Uri: https://techzaa.in/larkon/admin/assets/js/app.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\app.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/components/apexchart-area.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\components\apexchart-area.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/components/apexchart-bar.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\components\apexchart-bar.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/components/apexchart-boxplot.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\components\apexchart-boxplot.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/components/apexchart-bubble.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\components\apexchart-bubble.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/components/apexchart-candlestick.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\components\apexchart-candlestick.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/components/apexchart-column.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\components\apexchart-column.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/components/apexchart-heatmap.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\components\apexchart-heatmap.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/components/apexchart-line.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\components\apexchart-line.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/components/apexchart-mixed.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\components\apexchart-mixed.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/components/apexchart-pie.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\components\apexchart-pie.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/components/apexchart-polar-area.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\components\apexchart-polar-area.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/components/apexchart-radar.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\components\apexchart-radar.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/components/apexchart-radialbar.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\components\apexchart-radialbar.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/components/apexchart-scatter.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\components\apexchart-scatter.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/components/apexchart-timeline.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\components\apexchart-timeline.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/components/apexchart-treemap.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\components\apexchart-treemap.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/components/extended-rating.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\components\extended-rating.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/components/extended-sweetalert.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\components\extended-sweetalert.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/components/form-clipboard.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\components\form-clipboard.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/components/form-flatepicker.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\components\form-flatepicker.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/components/form-quilljs.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\components\form-quilljs.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/components/form-slider.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\components\form-slider.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/components/maps-canada.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\components\maps-canada.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/components/maps-google.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\components\maps-google.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/components/maps-iraq.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\components\maps-iraq.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/components/maps-russia.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\components\maps-russia.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/components/maps-spain.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\components\maps-spain.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/components/maps-us-aea-en.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\components\maps-us-aea-en.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/components/maps-us-lcc-en.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\components\maps-us-lcc-en.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/components/maps-us-mill-en.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\components\maps-us-mill-en.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/components/maps-vector.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\components\maps-vector.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/components/table-gridjs.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\components\table-gridjs.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/config.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\config.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/pages/app-calendar.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\pages\app-calendar.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/pages/app-chat.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\pages\app-chat.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/pages/app-email.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\pages\app-email.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/pages/coming-soon.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\pages\coming-soon.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/pages/coupons-add.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\pages\coupons-add.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/pages/customer-details.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\pages\customer-details.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/pages/dashboard.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\pages\dashboard.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/pages/invoice-add.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\pages\invoice-add.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/pages/order-cart.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\pages\order-cart.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/pages/product-details.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\pages\product-details.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/pages/product-grid.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\pages\product-grid.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/pages/seller-add.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\pages\seller-add.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/pages/seller-detail.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\pages\seller-detail.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/pages/widgets.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\pages\widgets.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/js/vendor.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\js\vendor.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/vendor/fullcalendar/main.min.css
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\vendor\fullcalendar\main.min.css
+Content Type: text/css
+
+Uri: https://techzaa.in/larkon/admin/assets/vendor/fullcalendar/main.min.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\vendor\fullcalendar\main.min.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/vendor/gmaps/gmaps.min.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\vendor\gmaps\gmaps.min.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/vendor/gridjs/gridjs.umd.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\vendor\gridjs\gridjs.umd.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/vendor/gridjs/theme/mermaid.min.css
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\vendor\gridjs\theme\mermaid.min.css
+Content Type: text/css
+
+Uri: https://techzaa.in/larkon/admin/assets/vendor/jsvectormap/js/jsvectormap.min.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\vendor\jsvectormap\js\jsvectormap.min.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/vendor/jsvectormap/maps/world-merc.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\vendor\jsvectormap\maps\world-merc.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/assets/vendor/jsvectormap/maps/world.js
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\assets\vendor\jsvectormap\maps\world.js
+Content Type: text/javascript
+
+Uri: https://techzaa.in/larkon/admin/attributes-add.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\attributes-add.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/attributes-edit.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\attributes-edit.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/attributes-list.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\attributes-list.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/auth-lock-screen.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\auth-lock-screen.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/auth-password.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\auth-password.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/auth-signin.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\auth-signin.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/auth-signup.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\auth-signup.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/category-add.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\category-add.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/category-edit.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\category-edit.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/category-list.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\category-list.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/charts-apex-area.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\charts-apex-area.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/charts-apex-bar.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\charts-apex-bar.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/charts-apex-boxplot.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\charts-apex-boxplot.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/charts-apex-bubble.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\charts-apex-bubble.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/charts-apex-candlestick.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\charts-apex-candlestick.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/charts-apex-column.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\charts-apex-column.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/charts-apex-heatmap.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\charts-apex-heatmap.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/charts-apex-line.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\charts-apex-line.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/charts-apex-mixed.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\charts-apex-mixed.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/charts-apex-pie.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\charts-apex-pie.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/charts-apex-polar-area.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\charts-apex-polar-area.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/charts-apex-radar.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\charts-apex-radar.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/charts-apex-radialbar.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\charts-apex-radialbar.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/charts-apex-scatter.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\charts-apex-scatter.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/charts-apex-timeline.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\charts-apex-timeline.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/charts-apex-treemap.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\charts-apex-treemap.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/coupons-add.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\coupons-add.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/coupons-list.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\coupons-list.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/customer-detail.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\customer-detail.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/customer-list.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\customer-list.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/extended-ratings.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\extended-ratings.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/extended-scrollbar.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\extended-scrollbar.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/extended-sweetalert.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\extended-sweetalert.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/extended-swiper-silder.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\extended-swiper-silder.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/extended-toastify.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\extended-toastify.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/forms-basic.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\forms-basic.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/forms-checkbox-radio.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\forms-checkbox-radio.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/forms-choices.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\forms-choices.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/forms-clipboard.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\forms-clipboard.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/forms-editors.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\forms-editors.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/forms-fileuploads.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\forms-fileuploads.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/forms-flatepicker.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\forms-flatepicker.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/forms-input-mask.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\forms-input-mask.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/forms-range-slider.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\forms-range-slider.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/forms-validation.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\forms-validation.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/forms-wizard.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\forms-wizard.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/help-center.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\help-center.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/icons-boxicons.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\icons-boxicons.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/icons-solar.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\icons-solar.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/index.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\index.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/inventory-received-orders.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\inventory-received-orders.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/inventory-warehouse.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\inventory-warehouse.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/invoice-add.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\invoice-add.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/invoice-details.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\invoice-details.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/invoice-list.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\invoice-list.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/maps-google.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\maps-google.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/maps-vector.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\maps-vector.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/order-cart.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\order-cart.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/order-checkout.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\order-checkout.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/order-detail.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\order-detail.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/orders-list.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\orders-list.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/pages-404-alt.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\pages-404-alt.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/pages-404.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\pages-404.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/pages-comingsoon.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\pages-comingsoon.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/pages-faqs.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\pages-faqs.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/pages-maintenance.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\pages-maintenance.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/pages-permissions.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\pages-permissions.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/pages-pricing.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\pages-pricing.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/pages-profile.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\pages-profile.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/pages-review.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\pages-review.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/pages-starter.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\pages-starter.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/pages-timeline.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\pages-timeline.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/privacy-policy.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\privacy-policy.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/product-add.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\product-add.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/product-details.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\product-details.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/product-edit.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\product-edit.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/product-grid.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\product-grid.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/product-list.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\product-list.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/purchase-list.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\purchase-list.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/purchase-order.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\purchase-order.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/purchase-returns.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\purchase-returns.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/role-add.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\role-add.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/role-edit.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\role-edit.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/role-list.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\role-list.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/seller-add.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\seller-add.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/seller-details.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\seller-details.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/seller-edit.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\seller-edit.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/seller-list.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\seller-list.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/settings.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\settings.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/tables-basic.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\tables-basic.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/tables-gridjs.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\tables-gridjs.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/ui-accordion.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\ui-accordion.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/ui-alerts.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\ui-alerts.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/ui-avatar.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\ui-avatar.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/ui-badge.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\ui-badge.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/ui-breadcrumb.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\ui-breadcrumb.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/ui-buttons.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\ui-buttons.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/ui-card.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\ui-card.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/ui-carousel.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\ui-carousel.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/ui-collapse.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\ui-collapse.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/ui-dropdown.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\ui-dropdown.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/ui-list-group.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\ui-list-group.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/ui-modal.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\ui-modal.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/ui-offcanvas.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\ui-offcanvas.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/ui-pagination.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\ui-pagination.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/ui-placeholders.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\ui-placeholders.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/ui-popovers.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\ui-popovers.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/ui-progress.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\ui-progress.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/ui-scrollspy.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\ui-scrollspy.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/ui-spinners.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\ui-spinners.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/ui-tabs.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\ui-tabs.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/ui-toasts.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\ui-toasts.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/ui-tooltips.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\ui-tooltips.html
+Content Type: text/html
+
+Uri: https://techzaa.in/larkon/admin/widgets.html
+File Name: C:\Downloaded Web Sites\techzaa.in\larkon\admin\widgets.html
+Content Type: text/html
+
